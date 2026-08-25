@@ -1,19 +1,9 @@
-@font-face {
-  font-family: ukai;
-  src: url('ukai.ttf');
-  /* Source: https://deb.debian.org/debian/pool/main/f/fonts-arphic-ukai/fonts-arphic-ukai_0.2.20080216.2.orig.tar.bz2 */
-}
-
 body {
   padding: 0;
   text-align: center;
   font-family: 'Garamond';
   background-color: #111111;
   color: #eeeeee;
-}
-
-b {
-  font-family: ukai;
 }
 
 p {
